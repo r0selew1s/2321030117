@@ -63,7 +63,7 @@ header{
 .phim{
     width: 19%;
     height: 20vh;
-    
+    background-color:  red;
     img{
         width: 100%;
         border-radius: 20px;

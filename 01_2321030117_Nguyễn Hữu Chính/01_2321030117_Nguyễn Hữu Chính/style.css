@@ -1,0 +1,100 @@
+body{
+    background-color: #d1f2ee;
+    color: white;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+    align-items: center;
+    background-color: #31b9df;
+    border-color: #2d2b34;
+}
+.danh-sach-muc{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    padding: 0;
+}
+.lien-ket-muc{
+    text-decoration: none;
+    color: #2d2b34;
+}
+.muc-dang-chon{
+    background-color: #c7f4f2;
+    padding: 10px 20px;
+    color: rgb(53, 49, 49);
+    border-radius: 20px;
+}
+.muc-rieng{
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+.logo{
+    width: 100px;
+}
+.nut-{
+            width: 100%;
+            padding: 5px 0;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #2fa4e7;
+}
+.muc-rieng:hover{
+    background-color: rgb(97, 162, 212);
+}
+.banner{
+    width: 90%;
+    height: 80vh;
+    /* background-color: red; */
+    margin: 20px auto;
+}
+.banner-img{
+    width: 100%;
+    border-radius: 20px;
+}
+.khoi-tren{
+    width: 90vh;
+    height: 10%;
+    margin-right:50%;
+    border: 1px solid #2fa4e7;
+   background-color: red;
+}
+.hinh-anh{
+    display: flex;
+    margin-left: 50%;
+    border: 1px solid #2fa4e7;
+    background-color: yellow;
+    
+}
+.phim{
+   width: 90vh;
+    height: 50%;
+    margin: 25vh auto;
+    border: 1px solid #2fa4e7;
+   background-color: blue;
+    img{
+        width: 100%;
+        border-radius: 20px;
+    }
+}
+.nhan-vat{
+    width: 100%;
+    height: 5vh;
+    margin: 5vh auto;
+}
+.danh-sach-nhan-vat{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 30px auto;
+    height: 10vh;
+}
+.anh-nhan-vat{
+    width: 100%;
+    height: 20vh;
+    img{
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+    }
+}

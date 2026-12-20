@@ -10,7 +10,7 @@ body {
     list-style: none;
     margin: 0;
     display: flex;
-c    padding: 10px;
+  padding: 10px;
     /* set các đối tượng bọc ở trong khối tự động cách
             nhau khoảng cách = giá trị truyền vào */
     gap: 15px;
@@ -32,6 +32,7 @@ main {
                 border sẽ có 3 tham số (độ dày - loại đường viền - màu sắc)
             */
     border-right: 1px solid #2fa4e7;
+    background-color: red;
 }
 
 p {
